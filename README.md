@@ -9,7 +9,7 @@ SpotDNS is an experimental, non-root companion for Spotify on Android. It combin
 3. On the OnePlus 13, open the downloaded APK and follow Android's install prompt. If asked, allow the app you used to download the APK to **Install unknown apps**. OxygenOS menu names vary; search Settings for “Install unknown apps.”
 4. Open SpotDNS after installation.
 
-If there is no release on that page yet, a release build has not completed. The project builds an APK automatically on GitHub Actions when a version tag such as `v0.1.0` is pushed.
+If there is no release on that page yet, a release build has not completed. A `v*` tag starts a GitHub Actions build and release. If GitHub holds the push-triggered run, open **Actions → Build Android APK → Run workflow** and select the version tag; the workflow will build and publish the APK.
 
 ## Install from a source checkout
 
