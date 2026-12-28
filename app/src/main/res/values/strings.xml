@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">SpotDNS</string>
+    <string name="accessibility_service_description">Detects visible Spotify ad labels and temporarily mutes device media audio.</string>
+</resources>
